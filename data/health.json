@@ -1,10 +1,10 @@
 {
  "berlin-polizei-versammlungen": {
-  "letzter_versuch": "2026-12-03T13:10Z",
-  "letzter_erfolg": "2026-12-03T13:10Z",
+  "letzter_versuch": "2026-12-04T09:07Z",
+  "letzter_erfolg": "2026-12-04T09:07Z",
   "fehler": null,
-  "zeilen": 1214,
+  "zeilen": 1222,
   "fehler_in_folge": 0,
-  "ereignisse": 6036
+  "ereignisse": 6042
  }
 }
