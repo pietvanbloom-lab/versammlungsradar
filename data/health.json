@@ -1,10 +1,10 @@
 {
  "berlin-polizei-versammlungen": {
-  "letzter_versuch": "2026-12-17T11:29Z",
+  "letzter_versuch": "2026-12-17T20:59Z",
   "letzter_erfolg": "2026-12-13T19:45Z",
   "fehler": "Abruf: HTTP Error 403: Forbidden",
   "zeilen": 1169,
-  "fehler_in_folge": 5,
+  "fehler_in_folge": 6,
   "ereignisse": 6167
  }
 }
