@@ -1,10 +1,10 @@
 {
  "berlin-polizei-versammlungen": {
-  "letzter_versuch": "2026-12-18T16:41Z",
-  "letzter_erfolg": "2026-12-13T19:45Z",
-  "fehler": "Abruf: HTTP Error 429: Too Many Requests",
-  "zeilen": 1169,
-  "fehler_in_folge": 8,
-  "ereignisse": 6167
+  "letzter_versuch": "2026-12-18T20:57Z",
+  "letzter_erfolg": "2026-12-18T20:57Z",
+  "fehler": null,
+  "zeilen": 1201,
+  "fehler_in_folge": 0,
+  "ereignisse": 6219
  }
 }
